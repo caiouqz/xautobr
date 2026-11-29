@@ -1,7 +1,6 @@
 # XAUTO BR
 
-Projeto brasileiro de instalação e configuração do **VIctory-NVIDIA** e do **XSEmu** no Windows. O XAUTO BR baixa os runtimes, aplica a configuração inicial e reúne os comandos para iniciar uma instalação local compatível. Pode ser usado sem assistente de IA.
-
+Projeto brasileiro de instalação e configuração do **VIctory-NVIDIA** e do **XSEmu** no Windows. O XAUTO BR baixa os runtimes, aplica a configuração inicial e reúne os comandos para iniciar uma instalação local compatível. 
 ## Requisitos
 
 - Windows 10 x64 (build 19041 ou superior) ou Windows 11.
